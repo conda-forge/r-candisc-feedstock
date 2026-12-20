@@ -3,7 +3,7 @@
 
 package:
   name: r-candisc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 08de55c084e570fd8db665476f048f914866f8f27714f1bc3a33aacd6b998e0b
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
